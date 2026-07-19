@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velvet Roast</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon-32x32.png">
+   </head>
+<body>
+
+    <header>
+        <nav class="navbar section-content">
+            <a href="#" class="nav-logo">
+            <h4 class="logo-text"><img src="logo-wicafe.png" class="nav-img" >Velvet Roast</h4>
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="home.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="About.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="Menu.html" class="nav-link">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a href="Gallery.html" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="Reservation.html" class="nav-link">Reservation</a>
+                </li>
+                <li class="nav-item">
+                    <a href="Contact.html" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="Login.html" class="nav-link" id="log"><i class="fa-solid fa-right-to-bracket"></i>Login</a>
+                </li>
+            </ul>
+        </nav>
+    </header> 
+
+    <section class="auth-container">
+        <div class="auth-box">
+            <h2>Creat an Account</h2>
+            <form>
+                <input type="text" placeholder="Full name" required>
+                <input type="email" placeholder="Enter email" required>
+                <div style="position: relative;">
+                <input type="password" placeholder="Enter password" id="password" required>
+                <i class="fa-regular fa-eye" onclick="togglePassword()"style="position: absolute; top:17px; right:14px;"></i>
+               </div>
+                <div style="position: relative;">
+                <input type="password" placeholder="Confirm password" id="password" required>
+                <i class="fa-regular fa-eye" onclick="togglePassword()"style="position: absolute; top:17px; right:14px;"></i>
+               </div>
+                <button type="submit">signup</button>
+
+                <p>Alread have an account? <a href="login.html">Login</a></p>
+            </form>
+        </div>
+    </section>
+</body>
+</html>
